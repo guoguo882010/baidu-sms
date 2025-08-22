@@ -1,0 +1,20 @@
+{
+  "name": "guoguo882010/baidu-sms",
+  "description": "百度短息发送",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "47088845",
+      "email": "47088845@qq.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "RSHDSDK\\BaiDuSMS\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=7.1"
+  }
+}
